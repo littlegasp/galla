@@ -1,0 +1,6 @@
+# Never upload these
+service-account.json
+kavach-private.jwk.json
+kavach-public.jwk.json
+evidence/
+node_modules/
